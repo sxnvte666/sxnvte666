@@ -1,30 +1,35 @@
-# sxnvte666
-linux enthusiast - os tinkerer - math aspirant - average music enjoyer
+<div align="center">
 
-### my "projects"
-- [nix-config](https://github.com/sxnvte666/nix-config) - NixOS configuration
-- [mango-arch](https://github.com/sxnvte666/mango-arch) - Arch Linux dotfiles
+# hey, i'm sxnvte666
 
+**linux enthusiast · os tinkerer · math aspirant · average music enjoyer**
 
-### currently learning
-- rust
-- deeper understanding of linux
-- ai??
+`music, dev, caffeine and gym`
 
-### [based](https://music.apple.com/us/song/lucifer/322166783)
+</div>
 
-### 
-<!--
-**sxnvte666/sxnvte666** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### `~/project`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌰 Pistachio Noir
+
+A family of desktop tools for Hyprland, built around a green-tinted dark palette and a soft pistachio accent. From the desktop shell to file management and editing, it's my take on a desktop that feels like one cohesive space.
+
+**[Explore the project →](https://github.com/pistachio-noir)** · **[Visit the website →](https://pistachio-noir.github.io/)**
+
+### `~/currently-learning`
+
+```text
+> C++                  getting comfortable with the language
+> linux                 going deeper than the surface
+> ai                    curious enough to find out
+```
+
+---
+
+<div align="center">
+
+*still breaking things*  
+
+</div>
