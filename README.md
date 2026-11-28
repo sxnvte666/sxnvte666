@@ -21,7 +21,7 @@ A family of desktop tools for Hyprland, built around a green-tinted dark palette
 ### `~/currently-learning`
 
 ```text
-> C++                  getting comfortable with the language
+> C++                   getting comfortable with the language
 > linux                 going deeper than the surface
 > ai                    curious enough to find out
 ```
